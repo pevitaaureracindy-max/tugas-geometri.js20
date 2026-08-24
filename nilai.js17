@@ -1,0 +1,21 @@
+const prompt = require("prompt-sync")({ sigint: true });
+console.log("==========================");
+console.log(" RATA-RATA NILAI RAPOT");
+console.log("==========================");
+let nama = prompt("Nama siswa: ");
+let matematika = Number(prompt("Nilai Matematika: "));
+let bahasaIndonesia = Number(prompt("Nilai Bahasa Indonesia: "));
+let bahasaInggris = Number(prompt("Nilai Bahasa Inggris: "));
+let ipa = Number(prompt("Nilai IPA: "));
+let ips = Number(prompt("Nilai IPS: "));
+let rataRata = (matematika + bahasaIndonesia + bahasaInggris + ipa + ips) / 5;
+console.log("==========================");
+console.log(`Nama: ${nama}`);
+console.log(`Rata-rata nilai: ${rataRata}`);
+
+if (rataRata >= 75) {
+    console.log("Keterangan: LULUS");
+} else {
+    console.log("Keterangan: TIDAK LULUS");
+}
+console.log("==========================");

@@ -1,0 +1,10 @@
+const prompt = require("prompt-sync")({ sigint: true });
+console.log("======================");
+console.log("KALKULATOR LIMAS SEGIEMPAT");
+console.log("======================");
+let sisi = Number(prompt("Sisi alas: "));
+let tinggi = Number(prompt("Tinggi limas: "));
+let luasAlas = sisi * sisi;
+let volume = (1 / 3) * luasAlas * tinggi;
+console.log(`Luas alas: ${luasAlas} cm2`);
+console.log(`Volume: ${volume} cm3`);

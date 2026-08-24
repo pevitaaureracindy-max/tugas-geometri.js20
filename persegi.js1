@@ -1,0 +1,7 @@
+const prompt = require("prompt-sync")({ sigint: true });
+console.log("==================");
+console.log("kalkulator persegi");
+console.log("==================");
+let s = Number(prompt("sisi:  "));
+let hasil_akhir = s * s 
+console.log("hasilnya adalah " + hasil_akhir);

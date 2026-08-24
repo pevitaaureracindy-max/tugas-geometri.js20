@@ -1,0 +1,11 @@
+const prompt = require("prompt-sync")({ sigint: true });
+console.log("======================");
+console.log("KALKULATOR KECEPATAN");
+console.log("======================");
+let jarak = Number(prompt("Jarak (km): "));
+let waktu = Number(prompt("Waktu (jam): "));
+let kecepatan = jarak / waktu;
+console.log("======================");
+console.log(`Jarak: ${jarak} km`);
+console.log(`Waktu: ${waktu} jam`);
+console.log(`Kecepatan: ${kecepatan} km/jam`);

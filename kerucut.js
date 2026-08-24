@@ -1,0 +1,11 @@
+const prompt = require("prompt-sync")({ sigint: true });
+console.log("======================");
+console.log("KALKULATOR KERUCUT");
+console.log("======================");
+let r = Number(prompt("Jari-jari: "));
+let tinggi = Number(prompt("Tinggi: "));
+let garisPelukis = Number(prompt("Garis pelukis: "));
+let volume = (1 / 3) * 3.14 * r * r * tinggi;
+let luasPermukaan = 3.14 * r * (r + garisPelukis);
+console.log(`Volume: ${volume} cm3`);
+console.log(`Luas permukaan: ${luasPermukaan} cm2`);

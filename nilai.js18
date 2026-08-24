@@ -1,0 +1,21 @@
+const prompt = require("prompt-sync")({ sigint: true });
+console.log("==============================");
+console.log("   NILAI PELAJARAN FAVORIT");
+console.log("==============================");
+let nama = prompt("Nama siswa: ");
+let pelajaran = prompt("Pelajaran favorit: ");
+let nilai = Number(prompt("Nilai pelajaran: "));
+console.log("==============================");
+console.log(`Nama: ${nama}`);
+console.log(`Pelajaran favorit: ${pelajaran}`);
+console.log(`Nilai: ${nilai}`);
+if (nilai >= 90) {
+    console.log("Predikat: Sangat Baik");
+} else if (nilai >= 80) {
+    console.log("Predikat: Baik");
+} else if (nilai >= 75) {
+    console.log("Predikat: Cukup");
+} else {
+    console.log("Predikat: Perlu Belajar Lagi");
+}
+console.log("==============================");

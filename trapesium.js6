@@ -1,0 +1,13 @@
+const prompt = require("prompt-sync")({ sigint: true });
+console.log("======================");
+console.log("KALKULATOR TRAPESIUM");
+console.log("======================");
+let sisiAtas = Number(prompt("Sisi atas: "));
+let sisiBawah = Number(prompt("Sisi bawah: "));
+let tinggi = Number(prompt("Tinggi: "));
+let sisiKiri = Number(prompt("Sisi kiri: "));
+let sisiKanan = Number(prompt("Sisi kanan: "));
+let hasilLuas = 0.5 * (sisiAtas + sisiBawah) * tinggi;
+let keliling = sisiAtas + sisiBawah + sisiKiri + sisiKanan;
+console.log(`Luas: ${hasilLuas} cm2`);
+console.log(`Keliling: ${keliling} cm`);

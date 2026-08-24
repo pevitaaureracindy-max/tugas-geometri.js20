@@ -1,0 +1,13 @@
+const prompt = require("prompt-sync")({ sigint: true });
+console.log("======================");
+console.log("   PENGHITUNG UMUR");
+console.log("======================");
+let nama = prompt("Nama: ");
+let tahunLahir = Number(prompt("Tahun lahir: "));
+let tahunSekarang = Number(prompt("Tahun sekarang: "));
+let umur = tahunSekarang - tahunLahir;
+console.log("======================");
+console.log(`Nama: ${nama}`);
+console.log(`Tahun lahir: ${tahunLahir}`);
+console.log(`Tahun sekarang: ${tahunSekarang}`);
+console.log(`Umur: ${umur} tahun`);

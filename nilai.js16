@@ -1,0 +1,20 @@
+const prompt = require("prompt-sync")({ sigint: true });
+console.log("======================");
+console.log("KALKULATOR NILAI");
+console.log("======================");
+let nama = prompt("Nama siswa: ");
+let tugas = Number(prompt("Nilai tugas: "));
+let uts = Number(prompt("Nilai UTS: "));
+let uas = Number(prompt("Nilai UAS: "));
+let nilaiAkhir = (tugas * 0.3) + (uts * 0.3) + (uas * 0.4);
+console.log("======================");
+console.log(`Nama: ${nama}`);
+console.log(`Nilai tugas: ${tugas}`);
+console.log(`Nilai UTS: ${uts}`);
+console.log(`Nilai UAS: ${uas}`);
+console.log(`Nilai akhir: ${nilaiAkhir}`);
+console.log(`Nilai akhir: ${nilaiAkhir}`);
+if (nilaiAkhir >= 75)
+console.log("Keterangan: LULUS");
+console.log("Keterangan: TIDAK LULUS");
+console.log("======================");
